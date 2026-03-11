@@ -1,0 +1,23 @@
+2026-03-09 15:29:38.795 | INFO     | __main__:<module>:51 - mps is available, running on mps.
+2026-03-09 15:29:38.795 | INFO     | __main__:<module>:59 - Loading Llama model...
+2026-03-09 15:29:38.898 | INFO     | fish_speech.models.text2semantic.llama:from_pretrained:432 - Loading model from checkpoints/openaudio-s1-mini, config: DualARModelArgs(model_type='dual_ar', vocab_size=155776, n_layer=28, n_head=16, dim=1024, intermediate_size=3072, n_local_heads=8, head_dim=128, rope_base=1000000, norm_eps=1e-06, max_seq_len=8192, dropout=0.0, tie_word_embeddings=False, attention_qkv_bias=False, attention_o_bias=False, attention_qk_norm=True, codebook_size=4096, num_codebooks=10, use_gradient_checkpointing=True, initializer_range=0.03125, is_reward_model=False, scale_codebook_embeddings=True, n_fast_layer=4, fast_dim=1024, fast_n_head=16, fast_n_local_heads=8, fast_head_dim=64, fast_intermediate_size=3072, fast_attention_qkv_bias=False, fast_attention_qk_norm=False, fast_attention_o_bias=False)
+2026-03-09 15:29:47.362 | INFO     | fish_speech.models.text2semantic.llama:from_pretrained:494 - Model weights loaded - Status: <All keys matched successfully>
+2026-03-09 15:29:48.793 | INFO     | fish_speech.models.text2semantic.inference:init_model:357 - Restored model from checkpoint
+2026-03-09 15:29:48.793 | INFO     | fish_speech.models.text2semantic.inference:init_model:362 - Using DualARTransformer
+2026-03-09 15:29:48.802 | INFO     | __main__:<module>:67 - Loading VQ-GAN model...
+/Users/cavon/Downloads/fish-speech-main/.venv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+2026-03-09 15:29:52.941 | INFO     | fish_speech.models.dac.inference:load_model:46 - Loaded model: <All keys matched successfully>
+2026-03-09 15:29:52.942 | INFO     | __main__:<module>:74 - Decoder model loaded, warming up...
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/cavon/Downloads/fish-speech-main/tools/run_webui.py", line 77, in <module>
+    inference_engine = TTSInferenceEngine(
+                       ^^^^^^^^^^^^^^^^^^^
+  File "/Users/cavon/Downloads/fish-speech-main/fish_speech/inference_engine/__init__.py", line 32, in __init__
+    super().__init__()
+  File "/Users/cavon/Downloads/fish-speech-main/fish_speech/inference_engine/reference_loader.py", line 34, in __init__
+    backends = torchaudio.list_audio_backends()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'torchaudio' has no attribute 'list_audio_backends'

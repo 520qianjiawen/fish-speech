@@ -1,0 +1,21 @@
+2026-03-09 15:31:09.927 | INFO     | __main__:<module>:51 - mps is available, running on mps.
+2026-03-09 15:31:09.927 | INFO     | __main__:<module>:59 - Loading Llama model...
+2026-03-09 15:31:10.059 | INFO     | fish_speech.models.text2semantic.llama:from_pretrained:432 - Loading model from checkpoints/openaudio-s1-mini, config: DualARModelArgs(model_type='dual_ar', vocab_size=155776, n_layer=28, n_head=16, dim=1024, intermediate_size=3072, n_local_heads=8, head_dim=128, rope_base=1000000, norm_eps=1e-06, max_seq_len=8192, dropout=0.0, tie_word_embeddings=False, attention_qkv_bias=False, attention_o_bias=False, attention_qk_norm=True, codebook_size=4096, num_codebooks=10, use_gradient_checkpointing=True, initializer_range=0.03125, is_reward_model=False, scale_codebook_embeddings=True, n_fast_layer=4, fast_dim=1024, fast_n_head=16, fast_n_local_heads=8, fast_head_dim=64, fast_intermediate_size=3072, fast_attention_qkv_bias=False, fast_attention_qk_norm=False, fast_attention_o_bias=False)
+2026-03-09 15:31:17.951 | INFO     | fish_speech.models.text2semantic.llama:from_pretrained:494 - Model weights loaded - Status: <All keys matched successfully>
+2026-03-09 15:31:19.161 | INFO     | fish_speech.models.text2semantic.inference:init_model:357 - Restored model from checkpoint
+2026-03-09 15:31:19.161 | INFO     | fish_speech.models.text2semantic.inference:init_model:362 - Using DualARTransformer
+2026-03-09 15:31:19.166 | INFO     | __main__:<module>:67 - Loading VQ-GAN model...
+/Users/cavon/Downloads/fish-speech-main/.venv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+2026-03-09 15:31:22.916 | INFO     | fish_speech.models.dac.inference:load_model:46 - Loaded model: <All keys matched successfully>
+2026-03-09 15:31:22.917 | INFO     | __main__:<module>:74 - Decoder model loaded, warming up...
+2026-03-09 15:31:22.936 | INFO     | fish_speech.models.text2semantic.inference:generate_long:457 - Encoded text: Hello world.
+  0%|          | 0/1023 [00:00<?, ?it/s]  0%|          | 1/1023 [00:01<17:04,  1.00s/it]  0%|          | 2/1023 [00:01<09:14,  1.84it/s]  0%|          | 3/1023 [00:01<06:42,  2.53it/s]  0%|          | 4/1023 [00:01<05:34,  3.04it/s]  0%|          | 5/1023 [00:01<04:55,  3.45it/s]  1%|          | 6/1023 [00:02<04:33,  3.72it/s]  1%|          | 7/1023 [00:02<04:16,  3.96it/s]  1%|          | 8/1023 [00:02<04:06,  4.12it/s]  1%|          | 9/1023 [00:02<04:07,  4.10it/s]  1%|          | 10/1023 [00:03<04:02,  4.17it/s]  1%|          | 11/1023 [00:03<04:01,  4.20it/s]  1%|          | 12/1023 [00:03<03:54,  4.32it/s]  1%|▏         | 13/1023 [00:03<03:49,  4.40it/s]  1%|▏         | 14/1023 [00:03<03:46,  4.45it/s]  1%|▏         | 15/1023 [00:04<03:45,  4.47it/s]  2%|▏         | 16/1023 [00:04<03:43,  4.51it/s]  2%|▏         | 17/1023 [00:04<03:42,  4.53it/s]  2%|▏         | 18/1023 [00:04<03:45,  4.47it/s]  2%|▏         | 18/1023 [00:05<04:54,  3.42it/s]
+2026-03-09 15:31:33.751 | INFO     | fish_speech.models.text2semantic.inference:generate_long:491 - Generated 20 tokens in 10.81 seconds, 1.85 tokens/sec
+2026-03-09 15:31:33.751 | INFO     | fish_speech.models.text2semantic.inference:generate_long:494 - Bandwidth achieved: 1.59 GB/s
+2026-03-09 15:31:33.943 | INFO     | fish_speech.inference_engine.vq_manager:decode_vq_tokens:20 - VQ features: torch.Size([10, 19])
+2026-03-09 15:31:36.030 | INFO     | __main__:<module>:101 - Warming up done, launching the web UI...
+/Users/cavon/Downloads/fish-speech-main/tools/webui/__init__.py:10: UserWarning: The parameters have been moved from the Blocks constructor to the launch() method in Gradio 6.0: theme. Please pass these parameters to launch() instead.
+  with gr.Blocks(theme=gr.themes.Base()) as app:
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
